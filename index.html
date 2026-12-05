@@ -454,7 +454,7 @@
     font-family:var(--serif);
     font-size:clamp(3.2rem,17vw,4.2rem);
     line-height:1;
-    color:var(--seal);
+    color:#c9a25a;
     font-weight:500;
   }
   .date-display .rest{
@@ -533,7 +533,7 @@
     flex-shrink:0;
     text-align:right;
     padding-top:.02rem;
-    color:var(--seal);
+    color:#000000;
   }
   .t-dot{
     position:relative;
@@ -605,7 +605,7 @@
   .cd-num{
     font-family:var(--serif);
     font-size:clamp(2rem,9vw,2.6rem);
-    color:var(--seal);
+    color:#c9a25a;
     line-height:1;
     font-weight:500;
     font-variant-numeric:tabular-nums;
@@ -775,7 +775,7 @@
   .ornament.reveal-premium.is-visible .diamond{opacity:1;transform:rotate(45deg) scale(1);}
 
   .timeline::before{opacity:.22;}
-  .timeline-progress{position:absolute;left:54px;top:6px;width:1px;height:0;background:linear-gradient(var(--gold),var(--seal));box-shadow:0 0 10px rgba(201,162,90,.45);z-index:1;pointer-events:none;}
+  .timeline-progress{position:absolute;left:54px;top:6px;width:1px;height:0;background:linear-gradient(#c9a25a,#c9a25a);box-shadow:0 0 10px rgba(201,162,90,.45);z-index:1;pointer-events:none;}
   .timeline li{opacity:.22;transform:translateX(16px);transition:opacity .55s ease,transform .7s cubic-bezier(.2,.8,.2,1);}
   .timeline li.timeline-lit{opacity:1;transform:none;}
   .timeline li .t-dot{z-index:2;transition:transform .35s ease,box-shadow .35s ease,background .35s ease;}
@@ -819,13 +819,13 @@
   .cinematic-guide .piece{
     position:absolute; width:28px; height:22px;
     left:38px; top:18px;
-    filter:drop-shadow(0 5px 5px rgba(47,42,53,.18)) drop-shadow(0 0 7px rgba(243,204,79,.28));
+    filter:drop-shadow(0 5px 5px rgba(47,42,53,.18)) drop-shadow(0 0 7px rgba(243,204,79,.45));
     animation:butterflyBody 2.4s ease-in-out infinite alternate;
   }
   .cinematic-guide .piece::before,
   .cinematic-guide .piece::after{
     content:""; position:absolute; top:2px; width:16px; height:19px;
-    background:linear-gradient(145deg,#fff5ba 0%,#f292db 48%,#bf88d8 100%);
+    background:linear-gradient(145deg,#fff3c4 0%,#e6c36a 48%,#c9a25a 100%);
     box-shadow:inset 0 0 0 1px rgba(255,255,255,.32);
   }
   .cinematic-guide .piece::before{
@@ -847,7 +847,7 @@
   .cinematic-guide .butterfly-two::before,
   .cinematic-guide .butterfly-two::after{
     content:""; position:absolute; top:1px; width:12px; height:15px;
-    background:linear-gradient(145deg,#dff9f1 0%,#74d2c1 48%,#a1b3ed 100%);
+    background:linear-gradient(145deg,#fff3c4 0%,#e6c36a 48%,#b8923f 100%);
   }
   .cinematic-guide .butterfly-two::before{
     right:50%; transform-origin:right center;
@@ -905,9 +905,9 @@
     transform:translate(-50%,-50%) scale(.25);
   }
   .heart-sparks{width:8px;height:8px;border-radius:50%;background:#fff8c9;
-    box-shadow:0 -42px 0 -1px #f3cc4f,30px -30px 0 -2px #f292db,43px 0 0 -2px #fff2a8,
-      30px 30px 0 -2px #bf88d8,0 43px 0 -1px #74d2c1,-30px 30px 0 -2px #f292db,
-      -43px 0 0 -2px #f3cc4f,-30px -30px 0 -2px #a1b3ed;
+    box-shadow:0 -42px 0 -1px #f3cc4f,30px -30px 0 -2px #e6c36a,43px 0 0 -2px #fff2a8,
+      30px 30px 0 -2px #c9a25a,0 43px 0 -1px #f3cc4f,-30px 30px 0 -2px #e6c36a,
+      -43px 0 0 -2px #f3cc4f,-30px -30px 0 -2px #c9a25a;
   }
   .cinematic-guide.heart-finale .heart-ring{animation:heartRing 1.35s ease-out .88s forwards}
   .cinematic-guide.heart-finale .heart-sparks{animation:heartSparks 1.15s ease-out 1.05s forwards}
@@ -915,7 +915,7 @@
     25%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(4.5)}}
   @keyframes heartSparks{0%{opacity:0;transform:translate(-50%,-50%) scale(.2) rotate(0)}
     30%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(1.8) rotate(35deg)}}
-  .cinematic-guide .trail{position:absolute;left:50%;top:-18px;width:5px;height:5px;border-radius:50%;background:#fff6d6;box-shadow:0 -16px 0 -1px rgba(243,204,79,.7),13px -7px 0 -1px rgba(242,146,219,.65),-12px -3px 0 -1px rgba(116,210,193,.65);animation:trailTwinkle 1.2s ease-in-out infinite alternate;}
+  .cinematic-guide .trail{position:absolute;left:50%;top:-18px;width:5px;height:5px;border-radius:50%;background:#fff6d6;box-shadow:0 -16px 0 -1px rgba(243,204,79,.7),13px -7px 0 -1px rgba(230,195,106,.65),-12px -3px 0 -1px rgba(201,162,90,.65);animation:trailTwinkle 1.2s ease-in-out infinite alternate;}
   @keyframes guideEnter{to{opacity:1;transform:translate(-50%,0) scale(1) rotate(8deg)}}
   @keyframes guideLeave{to{opacity:0;transform:translate(-50%,55vh) scale(.65) rotate(190deg)}}
   @keyframes guideFlutter{0%{transform:perspective(180px) rotateY(-34deg) rotateZ(-12deg) translateX(-8px)}100%{transform:perspective(180px) rotateY(38deg) rotateZ(16deg) translateX(8px)}}
@@ -1420,7 +1420,6 @@
     flash(.9, 700);
     ring(0, H * .05, H * .22, 7, 900);
     ring(0, H * .05, H * .22, 11, 1300);
-    burst(0, H * .05, 34, {colors:['#fff6d6','#ffe08a','#f3cc4f','#f6c0ec','#c9a25a'], min:5, max:13, dist:H * .85, flat:.75, glow:true, dur:1500});
     env.animate([
       {transform:'translateY(0) rotateX(0deg)'},
       {transform:'translateY(9px) rotateX(3deg)', offset:.3},
@@ -1476,8 +1475,6 @@
     buzz(40);
     flash(.75, 800);
     ring(0, H * .05, H * .2, 6, 800);
-    burst(0, H * .05, 14, {colors:['#b0505f','#7b1e2e','#5c1421'], min:4, max:9, dist:H * .5, flat:.8, gravity:H * .35, dur:1000});
-    burst(0, H * .05, 30, {colors:['#fff6d6','#ffe08a','#f3cc4f','#f292db','#74d2c1'], min:5, max:12, dist:H * .8, flat:.8, glow:true, dur:1400});
     hero.animate([{transform:'translate(0,0)'},{transform:'translate(-4px,2px)'},{transform:'translate(3px,-2px)'},{transform:'translate(0,0)'}], {duration:240});
     scene.animate([{transform:'scale(1)'},{transform:'scale(1.05)'}], {duration:1500, easing:'cubic-bezier(.3,.7,.3,1)', fill:'forwards'});
     const fall = (el, dx, dy, rot) => run(el, [
@@ -1537,10 +1534,8 @@
 
     // 7) finale: confetti and sparkles, hand the page back
     buzz([12, 30, 12]);
-    const cols = ['#74d2c1','#f292db','#f6ee79','#a1b3ed','#bf88d8','#f3cc4f'];
+    const cols = ['#fff6d6','#ffe08a','#f3cc4f','#c9a25a'];
     ring(0, 0, H * .3, 8, 1100);
-    burst(0, 0, 26, {colors:cols, min:8, max:20, dist:Math.min(210, window.innerWidth * .52), flat:.9, glow:true, dur:1500});
-    burst(0, -H * .3, 46, {colors:cols, min:7, max:13, rect:true, dist:Math.min(230, window.innerWidth * .6), flat:.9, lift:-H * .1, gravity:H * 1.2, dur:2300});
     tiltK = .35;
     showFinal();
     // Let the finale breathe, then the large confetti takes over as the visual guide.
